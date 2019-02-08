@@ -10,22 +10,24 @@ For more information, see my blog post [here]().
 
 # Blocks
 
-![Blocks for the extension](https://ceyhunozgun.github.io/awsAIScratchExtension/blocks.png)
+The extension includes blocks for Amazon Polly, Amazon Translate and Amazon Rekognition.
+All extension components have 2 common methods.
 
-## Generic Blocks
+![Common blocks for the extension](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/blocksCommon.png)
+This two blocks are used for showing and deleting the stored AWS credentials.
 
-### init AWS [region]
-Initialize AWS JavaScript SDK for connecting to the specified [AWS region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html).
-This block asks AWS Access Key Id and Secret Access Key with JavaScript prompt method and remembers if it is started again without closing the browser. For more information on getting access keys, see [here](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys).
-Please note that you **should keep your AWS secret keys private**, and I recommend you to apply 'Least Privileges' practice for these credentials by adding **AmazonPollyReadOnlyAccess** and **TranslateReadOnly** policies only. For more information, see [**IAM Best Practices**](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html). 
+When the first method is called the extension asks for AWS Access Key Id, AWS Secret Key and [AWS region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html).
+Enter your AWS Access Key Id and Secret Access Key. For more information on getting access keys, see [here](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys).
+Please note that you **should keep your AWS secret keys private**, and I recommend you to apply 'Least Privileges' practice for these credentials. For more information, see [**IAM Best Practices**](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html). 
 
 ## Amazon Polly Blocks
+![Blocks for Amazon Polly](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/blocksPolly.png)
 
 ### choose language [language]
 Selects the language that will be used by Amazon Polly. Currently supported languages are English, Spanish, French, German, Italian and Turkish.
 
-### say [text]
-Converts text to speech using Amazon Polly **[synthesizeSpeech](https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html)** method in selected language and plays the audio file.
+### Synthesize [text]
+Converts text to speech using Amazon Polly **[synthesizeSpeech](https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html)** method in selected language. When method returns AudioIsReady event is generated. If method is succeeds the path of audio file is returned. You can use the audio to set the Source property of Player component.
 
 ## Amazon Translate Blocks
 
