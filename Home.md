@@ -24,26 +24,20 @@ Please note that you **should keep your AWS secret keys private**, and I recomme
 ## Amazon Polly Blocks
 ![Blocks for Amazon Polly](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/blocksPolly.png)
 
-### choose language [language]
-Selects the language that will be used by Amazon Polly. Currently supported languages are English, Spanish, French, German, Italian and Turkish.
-
 ### Method Synthesize [text]
-Converts text to speech using Amazon Polly **[SynthesizeSpeech](https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html)** method in selected language. When method returns **AudioIsReady** event is generated. If method is succeeds the path of audio file is returned in the **audio** variable. You can use the audio to set the **Source** property of **Player** component to play the audio.
+Converts text to speech using Amazon Polly **[SynthesizeSpeech](https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html)** method in selected language. When method returns **AudioIsReady** event is generated. If the method succeeds, the path of audio file is returned in the **audio** variable. You can use the audio to set the **Source** property of **Player** component to play the audio.
 
 ### Property Language
-The language that will be used for speech.Currently supported values are en for English, es for Spanish, fr for French, de for German, it for Italian and tr for Turkish.
+The language that will be used for speech. Currently supported values are en for English, es for Spanish, fr for French, de for German, it for Italian and tr for Turkish.
 
 ## Amazon Translate Blocks
+![Blocks for Amazon Translate](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/blocksTranslate.png)
 
-### choose source language [language]
-Selects the language that will be used as source language by Amazon Translate. Currently supported languages are: Currently supported languages are English, Spanish, French, German, Italian and Turkish. Please note that Amazon Translate supports the translation from English to other languages and from other languages to English only for now.
+### Method Translate [text]
+Translates the text from **SourceLanguage** to **TargetLanguage** using Amazon Translate **[TranslateText](https://docs.aws.amazon.com/translate/latest/dg/API_TranslateText.html)** method. When method returns **TextTranslated** event is generated. If the method succeeds, the translated text is returned in the **translatedText** variable. 
 
-### choose target language [language]
-Selects the language that will be used as the target language by Amazon Translate. 
+### Property SourceLanguage
+The language that will be used as source language for the translation. Currently supported values are en for English, es for Spanish, fr for French, de for German, it for Italian and tr for Turkish.
 
-### translate [text]
-Translates the text from selected source language to selected target language using Amazon Translate [translateText](https://docs.aws.amazon.com/translate/latest/dg/API_TranslateText.html) method and sets translatedText variable.
-
-### translatedText
-Contains the translation result.
-
+### Property TargetLanguage
+The language that will be used as target language for the translation. Currently supported values are en for English, es for Spanish, fr for French, de for German, it for Italian and tr for Turkish.
