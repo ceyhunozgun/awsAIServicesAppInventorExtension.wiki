@@ -41,3 +41,14 @@ The language that will be used as source language for the translation. Currently
 
 ### Property TargetLanguage
 The language that will be used as target language for the translation. Currently supported values are en for English, es for Spanish, fr for French, de for German, it for Italian and tr for Turkish.
+
+## Amazon Rekognition Blocks
+![Blocks for Amazon Rekognition](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/blocksRekognition.png)
+
+### Method DetectLabels [image]
+Detects objects in the **image** provided and returns labels using Amazon Rekognition **[DetectLabels](https://docs.aws.amazon.com/rekognition/latest/dg/API_DetectLabels.html)** method. When method returns **LabelsDetected** event is generated. If the method succeeds, the labels are returned as a comma separated string in the **labels** variable. The **image** parameter is the path of the image and can be obtained from **image** variable in the 
+**AfterPicture** of **Camera** component.
+
+### Method DetectText [image]
+Detects text in the image provided and returns the texts using Amazon Rekognition **[DetectText](https://docs.aws.amazon.com/rekognition/latest/dg/API_DetectText.html)** method. When method returns **TextDetected** event is generated. If the method succeeds, the text is returned as a concatenated string in the **text** variable. The **image** parameter is the path of the image and can be obtained from **image** variable in the 
+**AfterPicture** of **Camera** component.
