@@ -6,7 +6,9 @@ Try extension with sample app called Fruit Detector [here](https://ceyhunozgun.g
 
 You can download the extension [here](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/tr.com.ceyhunozgun.appinventor.aws.aix).
 
-For more information, see my blog post [here]().
+You can build the extension with the information in [this file](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/appInvAWSAIServicesExtensionJavaProject.zip)
+
+For more information, see my blog post [here](https://hackernoon.com/your-kid-can-code-a-fruit-detector-with-this-mit-app-inventor-aws-ai-services-extension-231665c8bcdc).
 
 # Blocks
 
