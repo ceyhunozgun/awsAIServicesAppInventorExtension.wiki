@@ -4,7 +4,7 @@ AWS AI Services App Inventor Extension is a [App Inventor](http://ai2.appinvento
 
 Try extension with sample app called Fruit Detector [here](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/FruitDetector.aia). The app detects the fruit from the picture taken, translates its name to another language and says the translated name. You can try the app in App Inventor 2, [Thunkable](http://thunkable.com), [AppyBuilder](https://appybuilder.com/), [Kodular](https://www.kodular.io/), [DroidMaker](https://www.droidmaker.io/), [Hybro Studio](https://hybrostud.io).
 
-You can download the extension [here](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/tr.com.ceyhunozgun.appinventor.aws.aix). You can build the extension with the information in [this file](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/appInvAWSAIServicesExtensionJavaProject.zip)
+You can download the extension [here](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/tr.com.ceyhunozgun.appinventor.aws.aix). You can build the extension with the information in [this file](https://ceyhunozgun.github.io/awsAIServicesAppInventorExtension/appInvAWSAIServicesExtensionJavaProject.zip).
 
 For more information, see my blog post [here](https://hackernoon.com/your-kid-can-code-a-fruit-detector-with-this-mit-app-inventor-aws-ai-services-extension-231665c8bcdc).
 
